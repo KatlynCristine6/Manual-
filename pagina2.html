@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Comandos DML</h1>
+    <p>
+        <h3>Os comandos DML (Data Manipulation Language, ou Linguagem de Manipulação de Dados) são usados em bancos de dados para inserir, atualizar e excluir dados em tabelas
+            Os principais comandos são:
+        </h3>
+    </p>
+
+
+    <style>
+        .caixa-com-fundo {
+          background-color: rgb(186, 221, 233); /* Define a cor de fundo */
+          width: 1000px;
+          height: 80px;
+          padding: 30px; /* Espaçamento interno */
+          border: 1px solid black; /* Borda para visualizar a caixa */
+          font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+      </style>
+      <div class="caixa-com-fundo">
+        INSERT INTO
+        O comando <mark>INSERT INTO </mark> serve para inserir novas linhas (ou registros) em tabelas de bancos de dados.
+        Ele é especialmente útil quando você precisa alimentar uma base de dados com informações importantes, seja para testes, organização de dados ou criação de relatórios.
+        No MySQL, você não pode simplesmente digitar valores diretamente nas células, como faria em uma planilha. 
+        Em vez disso, é necessário usar comandos SQL para adicionar informações.
+        A sintaxe básica do comando é:
+    </div>
+
+    <h1> Exemplos práticos: </h1>
+    <img src="Captura de tela 2025-09-04 160832.png" alt="aplicativos">
+    <h1> Essa estrutura apresenta os seguintes elementos:</h1>
+    <h3> 
+        <ul> 
+            <li> <mark>nome_da_tabela:</mark> Nome da tabela onde os dados serão inseridos. </li>
+            <li> <mark>coluna1, coluna2, coluna3:</mark>  Colunas específicas onde os dados serão adicionados. </li>
+            <li> <mark>VALUES:</mark> Valores que correspondem às colunas listadas.</li>
+        </ul>
+    </h3>
+
+    <h3> Essa estrutura permite que você insira dados específicos em colunas selecionadas, garantindo que a tabela permaneça organizada e consistente.</h3>
+
+    <hr>
+
+    <h1> UPDATE </h1>
+    <h3> A sintaxe do comando UPDATE em SQL é usada para atualizar registros em uma tabela ou conjunto de dados. O comando tem a seguinte estrutura básica:</h3>
+    <img src="Captura de tela 2025-09-04 161636.png" alt="aplicativos">
+    <h3> Os elementos do comando UPDATE são:</h3>
+
+    <h3>
+        <ul>
+            <li> <mark>UPDATE: </mark>  Faz parte do comando que indica que desejamos atualizar informações em uma tabela. </li>
+            <li> <mark>[tabela_nome]:</mark> Este é o nome da tabela que desejamos atualizar. Dessa forma, se estivermos atualizando uma tabela sem especificar um nome, podemos deixar esse espaço em branco.</li>
+            <li> <mark>SET</mark> Utilizamos esse comando para definir as colunas que desejamos atualizar, juntamente com seus respectivos valores.</li>
+            <li> <mark>[coluna1] = [valor1], [coluna2] = [valor2], …: </mark> Aqui definimos as colunas que desejamos atualizar, junto com os novos valores que desejamos atribuir a essas colunas. Os valores podem ser expressos como uma string, uma constante, uma variável ou um resultado de uma função. </li>
+            <li> <mark>WHERE:</mark> Utilizamos esse comando para especificar uma condição que deve ser verdadeira para que a atualização ocorra. Dessa forma, se formos atualizar todos os registros da tabela, podemos deixar esse espaço em branco.</li>
+            <li> <mark>[condição]:</mark> Esta é a condição que deve ser verdadeira para que a atualização ocorra. A condição pode ser uma combinação de colunas e operadores (por exemplo, ‘=’ para igualdade, ‘<>’ para desigualdade, ‘>’, ‘<‘, ‘>=’, ‘<=’ para comparações etc.). </li>
+        </ul>
+    </h3>
+
+    <h1>Aqui está um exemplo de comando UPDATE que atualiza o nome de um aluno em uma tabela chamada “alunos”:</h1>
+    <img src="Captura de tela 2025-09-04 162024.png" alt="aplicativos">
+    <h3> Neste exemplo, estamos atualizando a coluna <mark>“nome”</mark> do aluno com o ID “1” para o valor <mark> “Novo Nome”.</mark> 
+        A condição WHERE <mark>id_aluno = 1</mark> garante que apenas o aluno com ID 1 será atualizado. 
+        Dessa forma, Se estivermos atualizando todos os registros da tabela, podemos deixar a condição em branco.</h3>
+
+    <hr> 
+
+    <h1> DELETE FROM</h1>
+    <h3>A instrução `DELETE` no MySQL é usada para remover permanentemente as linhas de uma tabela. 
+        Ele permite a exclusão de registros específicos com base em condições ou de todos os registros se nenhuma condição for especificada. 
+        Quando os dados são excluídos sem um backup, eles não podem ser recuperados.</h3>
+
+    <h1> USO </h1>
+    <h3> A instrução <mark>`DELETE`</mark> é usada para remover permanentemente os dados de uma tabela do banco de dados. 
+        É fundamental para o gerenciamento de dados, permitindo a limpeza de informações desatualizadas ou incorretas.</h3>
+
+    <img src="Captura de tela 2025-09-04 162640.png" alt="aplicativos">
+
+    <h3>Nessa sintaxe, <mark>`DELETE FROM table_name`</mark> especifica a tabela da qual os registros serão excluídos. 
+    A cláusula <mark>`WHERE`</mark> é crucial para especificar condições para direcionar linhas específicas; se você a omitir, resultará na exclusão de todas as linhas da tabela.</h3>
+
+</body>
+</html>

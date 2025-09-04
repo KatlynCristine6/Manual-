@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Cláusulas de Filtro</h1>
+    <p>
+    
+    </p>
+
+
+    <style>
+        .caixa-com-fundo {
+          background-color: rgb(186, 221, 233); /* Define a cor de fundo */
+          width: 1000px;
+          height: 80px;
+          padding: 30px; /* Espaçamento interno */
+          border: 1px solid black; /* Borda para visualizar a caixa */
+          font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+      </style>
+      <div class="caixa-com-fundo">
+
+        Cláusulas de filtro referem-se a condições e especificações que definem critérios para filtrar dados ou elementos num contexto geral, 
+        como em sistemas de análise de dados, ou a cláusulas contratuais que especificam os termos de entrega e condições de filtros físicos, como por exemplo, filtros para equipamentos, conforme visto em licitações e contratos. 
+    </div>
+
+    <h1> Exemplos práticos: </h1>
+    <hr> 
+    <h1> WHERE CONDIÇÃO:</h1>
+    <h3>Eu tenho duas tabelas no meu banco e realizo o JOIN com elas. 
+        Uma tabela é uma lista de pessoas e a outra lista características dessa pessoa. Pela lógica só existe uma pessoa e cada pessoa pode ter várias características, por isso duas tabelas. 
+        Então quando eu faço um JOIN aparece a mesma pessoa algumas vezes só que com sua característica do lado:</h3>
+    </h3>
+    <img src="Captura de tela 2025-09-04 163434.png" alt="aplicativos">
+
+    <h3>Se eu fizer o seguinte SELECT eu obtenho um resultado vazio </h3>
+    <img src="Captura de tela 2025-09-04 163524.png" alt="aplicativos">
+    <h3> Quando na verdade eu gostaria do seguinte resultado:</h3>
+    <img src="Captura de tela 2025-09-04 163626.png" alt="aplicativos">
+    <h3>Ou seja, ter como resultado, toda pessoa que seja <mark>'Divertida'</mark> e <mark>'Inteligente'.</mark></h3>
+    <h3>
+        Se na cláusula <mark>WHERE</mark> do SELECT eu usar IN ou OR o resultado também não é aquilo que espero, pelo exemplo dado, o SELECT retornaria todos os resultados, pois todos as pessoas tem como característica <mark>"Divertido":</mark>
+    </h3>
+    <img src="Captura de tela 2025-09-04 163836.png" alt="aplicativos">
+
+    <hr> 
+
+    <h1> AND, OR E NOT</h1>
+    <h3>Os operadores lógicos AND (e), OR (ou) e NOT (não) são usados para combinar ou modificar expressões booleanas, retornando um resultado verdadeiro ou falso. 
+        <mark>AND</mark> (usado com && ou and) retorna verdadeiro apenas se todas as condições forem verdadeiras. 
+        <mark>OR (usado com || ou or)</mark> retorna verdadeiro se pelo menos uma condição for verdadeira. 
+        <mark>NOT (usado com ! ou not)</mark> inverte o valor booleano de uma expressão, tornando verdadeiro o que era falso e vice-versa. </h3>
+
+    <h1> AND </h1>
+    <h3>
+        <ul>
+            <li> <mark> Lógica: </mark> Retorna verdadeiro apenas se ambos os operandos forem verdadeiros.</li>
+            <li> <mark> Exemplo em Python: </mark></li>
+        </ul>
+    </h3>
+
+    <img src="Captura de tela 2025-09-04 164400.png" alt="aplicativos">
+
+    <hr>
+
+    <h1> OR </h1>
+    <h3>
+        <ul>
+            <li> <mark> Lógica: </mark> Retorna verdadeiro se pelo menos um dos operandos for verdadeiro.</li>
+            <li> <mark> Exemplo em Python: </mark></li>
+        </ul>
+    </h3>
+    <img src="Captura de tela 2025-09-04 164455.png" alt="aplicativos">
+
+    <hr>
+
+    <h1> NOT </h1>
+    <h3>
+        <ul>
+            <li> <mark> Lógica: </mark> Inverte o valor booleano de um operando.</li>
+            <li> <mark> Exemplo em Python: </mark></li>
+        </ul>
+    </h3>
+    <img src="Captura de tela 2025-09-04 164623.png" alt="aplicativos">
+
+    <hr>
+
+    <h1> LIKE </h1>
+    <h3> O operador LIKE é usado em SQL e outras linguagens de programação para buscar dados que correspondam a um padrão especificado, <mark>utilizando caracteres curinga como % para zero ou mais caracteres e _ para um único caractere.</mark> 
+        Exemplos incluem <mark>LIKE 'a%' (começa com "a")</mark>, <mark>LIKE '%Street%' (contém "Street")</mark> e <mark>LIKE 'Sm_th' (começa com "Sm",</mark> tem qualquer caractere no meio e termina com "th"). </h3>
+
+    <h3> A sintaxe geral é WHERE coluna LIKE 'padrão' </h3>
+
+    <h3>
+        <ul>
+            <li> <mark> a%: </mark> Corresponde a qualquer string que comece com a letra "a". </li>
+            <li> <mark> %Street%: </mark> Corresponde a qualquer string que contenha a palavra "Street" em qualquer parte. </li>
+            <li> <mark> Sm_th: </mark> Corresponde a strings de cinco caracteres que começam com "Sm", têm um caractere qualquer no meio e terminam com "th". </li>
+            <li> <mark> [A-Z]: </mark> Em algumas linguagens como Visual Basic, pode corresponder a um único caractere que seja uma letra maiúscula. </li>
+            <li> <mark> [a-c]: </mark> Corresponde a qualquer um dos caracteres 'a', 'b' ou 'c'. </li>
+        </ul>
+    </h3>
+
+    <h1> Selecionar produtos que começam com "a": </h1>
+    <img src="Captura de tela 2025-09-04 165231.png" alt="aplicativos">
+    <img src="Captura de tela 2025-09-04 165324.png" alt="aplicativos">
+
+</body>
+</html>

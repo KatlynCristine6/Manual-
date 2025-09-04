@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Consultas e Relacionamentos </h1>
+    <p>
+    
+    </p>
+
+    <h1> SELECT </h1>
+   
+    <h3>Com a cláusula SELECT, a principal função do SELECT é consultar/buscar os dados de uma tabela em um banco de dados.</h3>
+
+    <h3>A sintaxe básica do comando é: </h3>
+    <img src="Captura de tela 2025-09-04 170004.png" alt="aplicativos">
+
+    <h3> Bom, nós temos em nosso banco de dados a tabela de clientes:</h3>
+    <img src="Captura de tela 2025-09-04 170107.png" alt="aplicativos">
+
+    <h3>Então, para consultar podemos fazer de duas formas:</h3>
+    <h3> Trazendo todos os campos: </h3>
+    <img src="Captura de tela 2025-09-04 170212.png" alt="aplicativos">
+
+    <h3>Neste comando, todos clientes são retornados.
+
+        Ou </h3>
+
+    <img src="Captura de tela 2025-09-04 170304.png" alt="aplicativos">
+
+    <h3> Neste comando, nome e telefone de todos os clientes são retornados. </h3>
+
+    <h3> O asterisco representa todos os campos. É bem prático, mas não muito utilizado. 
+        Ao usar o asterisco para trazer todos os campos, ele obriga o servidor do banco de dados a procurar os campos antes de trazer os dados e assim, causando uma demora no retorno da consulta.</h3>
+
+    <h1> Selecionar produtos que começam com "a": </h1>
+    <img src="Captura de tela 2025-09-04 165231.png" alt="aplicativos">
+    <img src="Captura de tela 2025-09-04 165324.png" alt="aplicativos">
+
+    <hr>
+
+    <h1> SELECT COM WHERE</h1>
+    <h3> O WHERE é utilizado no SQL para passar condições/regras de filtragem.
+
+        Vamos supor que queremos ver todos clientes do gênero feminino em nossa tabela, então, utilizamos o WHERE para realizar essa filtragem:</h3>
+
+    <img src="Captura de tela 2025-09-04 170511.png" alt="aplicativos">
+    <h3> Neste comando, todos clientes do gênero feminino são retornados.
+
+        Também podemos usar operadores lógicos para usar mais de uma condição dentro do WHERE.</h3>
+
+    <img src="Captura de tela 2025-09-04 170650.png" alt="aplicativos">
+    <h3> Neste comando, todos os clientes do gênero feminino com nomes que iniciam com R serão retornados.
+
+        Além do operador de igual (=) temos o IN e o BETWEEN.
+        
+    <mark>IN</mark>
+        
+        O IN é utilizado para fazer a filtragem a partir de uma lista de buscas.</h3>
+
+    <img src="Captura de tela 2025-09-04 170906.png" alt="aplicativos">
+    <h3> Neste comando, todos os clientes com id 1, 2 e 3 serão retornados.</h3>
+
+    <mark> BETWEEN</mark>
+    <h3> O BETWEEN é utilizado para fazer buscas entre intervalos. É mais utilizado para filtrar intervalos de datas.</h3>
+    <img src="Captura de tela 2025-09-04 171122.png" alt="aplicativos">
+    <h3> Neste comando, todos os clientes que foram cadastrados entre essas datas serão retornados.</h3>
+
+    <hr>
+    <h1> JOIN</h1>
+    <h3> O Inner Join é o método de junção mais conhecido e, como ilustra a Figura 2, retorna os registros que são comuns às duas tabelas.</h3>
+
+    <h3> Na Listagem 3 temos um exemplo de consulta com esse tipo de join, e na Figura 3 podemos ver seu resultado.</h3>
+
+    <img src="Captura de tela 2025-09-04 170650.png" alt="aplicativos">
+    <h3> Neste comando, todos os clientes do gênero feminino com nomes que iniciam com R serão retornados.
+
+        Além do operador de igual (=) temos o IN e o BETWEEN.</h3>
+
+    <img src="Captura de tela 2025-09-04 171438.png" alt="aplicativos">
+        
+</body>
+</html>
